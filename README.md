@@ -1,11 +1,5 @@
-# umbrella-excuse-one-liner
-
-One-liner contest entry about an umbrella excuse.
-
-## Owner
-
-[@cassim1030](https://github.com/cassim1030)
-
-## Entry
-
-See `entry.txt` for the entry text and `main.ts` for the entry code. See `HANDOVER.md` for handover notes.
+# Umbrella Excuse
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/cassim1030/umbrella-excuse-one-liner/rank.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/cassim1030/umbrella-excuse-one-liner/reward.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+Run: `MAKEFUN_OUTPUT_DIR=/output node main.ts`
